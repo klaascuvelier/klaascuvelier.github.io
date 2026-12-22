@@ -4,3 +4,4 @@ _tmp
 .DS_Store
 node_modules
 src/_includes/css/main.css
+IMPROVEMENTS.md
